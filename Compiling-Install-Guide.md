@@ -32,7 +32,7 @@
      ```
      cd /usr/src/q3lite
      ```
-  6. The default code branch is the stable branch `master`. If you wish to compile that branch then proceed to the next step. If you want to compile the latest code branch `dev`, then you'll need to change to that branch:
+  6. The default code branch is the stable branch `master`. If you wish to compile that branch then proceed to the  next step. If you want to compile the latest code branch `dev`, then you'll need to change to that branch:
      ```
      git checkout dev
      ```
@@ -40,7 +40,7 @@
      ```
      sudo ./make-raspberrypi.sh
      ```
-  8. When the compile process completes it's time for a little dance.
+  8. When the compile process completes it's time for a little dance. You can proceed to the Installation section below.
 
   The following variables may be set in the make-raspberrypi.sh script (or the
   make-script for your platform) to change compile options:
