@@ -6,17 +6,18 @@
 
 ### Features
 
-  * Built on the latest ioquake3 code base using OpenGL ES.  
-  <img src="https://raw.githubusercontent.com/cdev-tux/q3lite/master/misc/q3lite/img/app_menu.jpg" width="345" align="right" style="margin-left:10px;margin-top:8px" alt="App Menu">
-  * Set the game resolution independent of your desktop resolution on the Pi.  
-  * Play full screen with or without x11 running.  
-  * Optimized player and dedicated server config files included with instructions for each setting.  
-  * The provided compile script automatically detects the Pi processor type and sets optimized compiler settings.  
+<img src="https://raw.githubusercontent.com/cdev-tux/q3lite/master/misc/q3lite/img/app_menu.jpg" width="345" align="right" style="margin-left:10px;margin-top:8px" alt="App Menu">
+
+  * Built on the latest ioq3 codebase using OpenGL ES.
+  * Set the game resolution independent of your desktop resolution on the Pi.
+  * Play full screen with or without x11 running.
+  * Optimized player and dedicated server config files included with instructions for each setting.
+  * The provided compile script automatically detects the Pi processor type and sets optimized compiler settings.
   * Includes a robust installer to automatically create game directories, copy game files and download&nbsp;/&nbsp;install updated pak files from the Q3A Point Release. It can also install SDL2 dynamic libraries so there's no need to compile or preinstall SDL2. The installer creates game, server, rcon and timedemo launch icons in the applications menu as seen in the image above.  
-  **Note:** You'll still need to copy the pak0.pk3 file from your full version of Quake III Arena to play the game. See section 1.1 of the [[Q3lite FAQ|Q3lite-FAQ]] for details.  
-  * Uninstaller included for removing installation if desired.  
-  * Includes all files and step by step instructions to run a dedicated server from the applications menu or as a systemd service at boot time.  
-  * Timedemo four runs at ~140 fps on a Pi 3 at 720P (without overclocking).  
+  **Note:** You'll still need to copy the pak0.pk3 file from your full version of Quake III Arena to play the game. See section 1.1 of the [[Q3lite FAQ|Q3lite-FAQ]] for details.
+  * Uninstaller included for removing installation if desired.
+  * Includes all files and step by step instructions to run a dedicated server from the applications menu or as a systemd service at boot time.
+  * Timedemo four runs at ~140 fps on a Pi 3 at 720P (without overclocking).
 
 ### Getting Started
 
