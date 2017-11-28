@@ -30,7 +30,7 @@
 
   * [[Compiling and Installation Guide|Compiling-Install-Guide]]  
   * [[Q3lite FAQ|Q3lite-FAQ]]  
-  * See additional documentation in the sidebar to the right.
+  * See additional documentation in the sidebar to the upper right.
 
 ### Resources/Links
   * [Q3lite Source Code](https://github.com/cdev-tux/q3lite)
