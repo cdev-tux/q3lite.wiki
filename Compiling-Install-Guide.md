@@ -155,10 +155,11 @@ If using Raspbian Lite you can enter at the command prompt: `sudo q3lite`. To ru
 &nbsp;  
   **Let's Start Compiling**
 
-  1. If you already installed SDL2 by typing `sudo apt-get install libsdl2-dev` previously you'll need to remove it. The SDL2 libraries in the Raspbian repositories won't work with Q3lite.
+  1. If you already installed SDL2 by typing `sudo apt-get install libsdl2-dev` previously you'll need to remove it. The SDL2 libraries in the Raspbian repositories won't work with Q3lite. Enter in a terminal, one line at a time:
 
   ```
   sudo apt-get remove -y --force-yes libsdl2-dev
+
   sudo apt-get autoremove -y
   ```
   2. Install SDL2 build dependencies if you haven't already.  Note that these are the same prerequisites as Q3lite requires with the addition of the "debhelper" package at the end of the list. Copy and paste all of the text below into a terminal:
