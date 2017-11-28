@@ -2,10 +2,10 @@
 ## <div style="text-align:center">Compiling and Installation Guide </div><BR CLEAR=”left” />
 
 
-&nbsp; &nbsp; Q3lite can install SDL2 dynamic libraries during installation so there's no need to compile or preinstall SDL2. You can also choose to compile SDL2 yourself and tell Q3lite to use the installed libraries. See the section below entitled "Compiling SDL2 From Source Code" for details. Please keep in mind that Q3lite is currently compatible with SDL2-2.0.4 only. Newer versions of SDL2 will have subtle issues due to incompatibilities with the Q3lite OpenGL ES 1.1 renderer.
+&nbsp; &nbsp; Q3lite can install SDL2 dynamic libraries during installation, so there's no need to compile or preinstall SDL2. You can also choose to compile SDL2 yourself and tell Q3lite to use the installed libraries. See the section below entitled "Compiling SDL2 From Source Code" for details. Please keep in mind that Q3lite is currently compatible with SDL2-2.0.4 only. Newer versions of SDL2 will have subtle issues due to incompatibilities with the Q3lite OpenGL ES 1.1 renderer.
 
 #### Compiling Q3lite  
-  1. Make sure that you have all Raspbian updates installed.  The compile may fail if you don't have all of the updates. Your Pi will need to be connected to the Internet to install these. Enter in a terminal one line at a time:
+  1. Make sure that you have all Raspbian updates installed.  The compile may fail if you don't have all of the updates. Your Pi will need to be connected to the Internet to install these. Enter in a terminal, one line at a time:
   ```
      sudo apt-get update && sudo apt-get upgrade && sudo apt-get dist-upgrade
 
@@ -161,7 +161,7 @@ If using Raspbian Lite you can enter at the command prompt: `sudo q3lite`. To ru
   sudo apt-get remove -y --force-yes libsdl2-dev
   sudo apt-get autoremove -y
   ```
-  2. Install SDL2 build dependencies if you haven't already.  Note that these are the same prerequisites as Q3lite requires with the addition of the "debhelper" package at the end of the list.
+  2. Install SDL2 build dependencies if you haven't already.  Note that these are the same prerequisites as Q3lite requires with the addition of the "debhelper" package at the end of the list. Copy and paste all of the text below into a terminal:
 
   ```
   sudo apt-get update && sudo apt-get install git libasound2-dev \
