@@ -120,7 +120,8 @@
 
 <img src="https://raw.githubusercontent.com/cdev-tux/q3lite/master/misc/q3lite/img/app_menu.jpg" width="345" align="right" style="margin-left:15px;margin-top:40px" alt="App Menu">
 
-  6. You can launch Q3lite from the applications menu located in the Games section or by right-clicking on the  applications menu icon for Q3lite and choosing "Add to desktop" to create a desktop launch icon. If using Raspbian Lite you can enter at the command prompt: `sudo q3lite`. To run a timedemo, enter at the command prompt: `sudo q3lite timedemo`. To run a dedicated server, you can enter: `sudo q3lite-ded`.
+  6. You can launch Q3lite from the applications menu located in the Games section or by right-clicking on the  applications menu icon for Q3lite and choosing "Add to desktop" to create a desktop launch icon.  
+If using Raspbian Lite you can enter at the command prompt: `sudo q3lite`. To run a timedemo, enter at the command prompt: `sudo q3lite timedemo`. To run a dedicated server, you can enter: `sudo q3lite-ded`.
 
   7. Don't forget to copy the pak0.pk3 file from your full version of Quake3 (or Steam/GOG version) to:
  `/usr/local/games/quake3/baseq3`.
