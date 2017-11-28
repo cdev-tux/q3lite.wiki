@@ -1,35 +1,33 @@
 &nbsp;
 ## <div style="text-align:center">Q3lite FAQ - Frequently Asked Questions </div><br clear="left" />
 
-<style> .indented {   padding-left: 50pt;   padding-right: 50pt; }
-</style>
-
 &nbsp; &nbsp; The Q3lite FAQ should answer many of the common questions about the game.  You can also refer to the [README.md](https://github.com/cdev-tux/q3lite/blob/master/README.md) file located in the Q3lite source directory for additional information.
 
-**Section 1: General Q3lite Questions**  
+**Section 1: General Q3lite Questions**
 
-<p class="indented">1.1 - Does Q3lite contain everything needed to run Quake III Arena?  
-1.2 - How do I launch Q3lite?</a>  
-1.3 - Can I launch Q3lite from a non-graphical command line?  
-1.4 - I launched Q3lite from the desktop and I have a black screen?  
-1.5 - How do I change game settings and have them reload automatically?  
-1.6 - Where can I get custom Q3 maps for use with Q3lite?  
-1.7 - How do I run a timedemo to benchmark the game?  
-1.8 - How can I launch a dedicated server on the desktop/cmdline?  
-1.9 - How do I launch a dedicated server in the background?  
-</p>
+    1.1 - Does Q3lite contain everything needed to run Quake III Arena?
+    1.2 - How do I launch Q3lite?
+    1.3 - Can I launch Q3lite from a non-graphical command line?
+    1.4 - I launched Q3lite from the desktop and I have a black screen?
+    1.5 - How do I change game settings and have them reload automatically?
+    1.6 - Where can I get custom Q3 maps for use with Q3lite?
+    1.7 - How do I run a timedemo to benchmark the game?
+    1.8 - How can I launch a dedicated server on the desktop/cmdline?
+    1.9 - How do I launch a dedicated server in the background?
+
 
 **Section 2: Raspberry Pi Specific Questions**  
-<p class="indented">2.1 - Which versions of the Pi will Q3lite compile and run on?  
-2.2 - What Pi memory split should I use with Q3lite?  
-2.3 - Can I change the Q3 screen resolution from the default desktop resolution?  
-2.4 - Why are my keyboard keypresses leaking back to the desktop when I run Q3lite?  
-2.5 - Why is my mouse sluggish even with acceleration maxed out?  
-2.6 - How do I set up Q3lite on Raspbian Lite?  
-2.7 - How can I fix distorted sound output from the 3.5mm audio jack?  
-2.8 - Can I swap an SD card w/Q3lite from a Pi 1 to a Pi 3 or vice versa?  
-2.9 - How can I improve game performance?
-</p>
+
+    2.1 - Which versions of the Pi will Q3lite compile and run on?  
+    2.2 - What Pi memory split should I use with Q3lite?  
+    2.3 - Can I change the Q3 screen resolution from the default desktop resolution?  
+    2.4 - Why are my keyboard keypresses leaking back to the desktop when I run Q3lite?  
+    2.5 - Why is my mouse sluggish even with acceleration maxed out?  
+    2.6 - How do I set up Q3lite on Raspbian Lite?  
+    2.7 - How can I fix distorted sound output from the 3.5mm audio jack?  
+    2.8 - Can I swap an SD card w/Q3lite from a Pi 1 to a Pi 3 or vice versa?  
+    2.9 - How can I improve game performance?
+
 
 ---
 
@@ -38,7 +36,8 @@
 &nbsp;
 ##### 1.1 - Does Q3lite contain everything needed to run Quake III Arena?  
 
-No, you'll still need to copy the pak0.pk3 file from your full version of Quake III Arena to the Q3lite directory: `/usr/local/games/quake3/baseq3`.  You can purchase a copy of Q3 from Steam or GOG, search for "Quake III". It goes on sale from time to time for as little as $6. If you receive an error about the pak0.pk3 file then it is likely corrupted or missing. You'll also need the updated pak files from the Quake III Arena 1.32 point release.  These files are named pak1.pk3 - pak8.pk3 and need to be copied to the directory: `/usr/local/games/quake3/baseq3`.  The Q3lite installer will install these files for you if you agree to the id software EULA.  If needed you can download the pak files from: https://ioquake3.org/extras/patch-data/ manually and copy them to the Q3lite directory mentioned above.  You can also download the Quake III Arena 1.32 point release and extract the updated pak files from that. The point release file is in x86 format, so you'll need a 32 bit x86 Linux PC to extract the files.
+No, you'll still need to copy the pak0.pk3 file from your full version of Quake III Arena to the Q3lite directory:      `/usr/local/games/quake3/baseq3`. You can purchase a copy of Q3 from Steam or GOG, search for "Quake III". It goes   on sale from time to time for as little as $6. If you receive an error about the pak0.pk3 file then it is likely corrupted or missing. You'll also need the updated pak files from the Quake III Arena 1.32 point release.  These files are named pak1.pk3 - pak8.pk3 and need to be copied to the directory: `/usr/local/games/quake3/baseq3`.  The Q3lite installer will install these files for you if you agree to the id software EULA.  If needed you can download the pak files from: https://ioquake3.org/extras/patch-data/ manually and copy them to the Q3lite directory mentioned above.  You can also download the Quake III Arena 1.32 point release and extract the updated pak files from that. The point release file is in x86 format, so you'll need a 32 bit x86 Linux PC to extract the files.
+
 
 &nbsp; &nbsp; `https://github.com/nrempel/q3-server/blob/master/linuxq3apoint-1.32b-3.x86.run`  
 
