@@ -34,7 +34,7 @@
      ```
   6. The default code branch is the stable branch `master`. If you wish to compile that branch then proceed to the  next step. If you want to compile the latest code branch `dev`, then you'll need to change to that branch:
      ```
-     git checkout dev
+     sudo git checkout dev
      ```
   7. Run the make-raspberrypi.sh script as root.
      ```
