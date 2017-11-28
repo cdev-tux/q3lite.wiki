@@ -131,7 +131,7 @@ If using Raspbian Lite you can enter at the command prompt: `sudo q3lite`. To ru
 
 #### Troubleshooting  
 
-  If you launch Q3lite and it doesn't start up, check ~/.q3a/baseq3/crashlog.txt for error messages. You can also launch Q3lite from a terminal with `sudo q3lite` to see additional error messages after the game runs. If you get to a black screen during the game or after it closes, you can return to the desktop by pressing `Ctrl+Alt+F1` then `Ctrl+Alt+F7`. If running Raspbian Lite you can press `Ctrl+Alt+F2` then `Ctrl+Alt+F1` to get back to tty1. If your keyboard and mouse don't function, simply unplug them for a few seconds and plug them back in. You can then close any error windows on the desktop if it's running. If you have any other issues always check the  
+  If you launch Q3lite and it doesn't start up, check `~/.q3a/baseq3/crashlog.txt` for error messages. You can also launch Q3lite from a terminal with `sudo q3lite` to see additional error messages after the game runs. If you get to a black screen during the game or after it closes, you can return to the desktop by pressing `Ctrl+Alt+F1` then `Ctrl+Alt+F7`. If running Raspbian Lite you can press `Ctrl+Alt+F2` then `Ctrl+Alt+F1` to get back to tty1. If your keyboard and mouse don't function, simply unplug them for a few seconds and plug them back in. You can then close any error windows on the desktop if it's running. If you have any other issues always check the  
  `~/.q3a/baseq3/crashlog.txt` for error messages.
 
   ---
