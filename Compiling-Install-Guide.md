@@ -5,7 +5,7 @@
 &nbsp; &nbsp; Q3lite can install SDL2 dynamic libraries during installation so there's no need to compile or preinstall SDL2. You can also choose to compile SDL2 yourself and tell Q3lite to use the installed libraries. See the section below entitled "Compiling SDL2 From Source Code" for details. Please keep in mind that Q3lite is currently compatible with SDL2-2.0.4 only. Newer versions of SDL2 will have subtle issues due to incompatibilities with the Q3lite OpenGL ES 1.1 renderer.
 
 #### Compiling Q3lite  
-  1. Make sure that you have all Raspbian updates installed.  The compile may fail if you don't have all of the updates. Your Pi will need to be connected to the Internet to install these. Enter in a terminal:
+  1. Make sure that you have all Raspbian updates installed.  The compile may fail if you don't have all of the updates. Your Pi will need to be connected to the Internet to install these. Enter in a terminal one line at a time:
   ```
      sudo apt-get update && sudo apt-get upgrade && sudo apt-get dist-upgrade
 
@@ -14,7 +14,7 @@
      sudo reboot
   ```
 
-  2. Verify that you have these prerequisites installed before compiling. Enter in a terminal:
+  2. Verify that you have these prerequisites installed before compiling. Copy and paste all of the text below into a terminal:
      ```
      sudo apt-get update && sudo apt-get install git libasound2-dev \
                 libudev-dev libibus-1-dev libevdev-dev libdbus-1-dev \
