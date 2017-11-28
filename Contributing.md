@@ -1,8 +1,5 @@
 &nbsp;
-## <div style="text-align:center"; img src="q3lite-screenshot.jpg">Q3lite Contributing Guide</div><br clear="left" />
-
-<style> .indented {   padding-left: 50pt;   padding-right: 50pt; }
-</style>
+## <div style="text-align:center">Q3lite Contributing Guide </div><br clear="center" />
 
 &nbsp; &nbsp; This is a general reference for contributing to the Q3lite project. If you're thinking about programming new features please use the [Issues tracker](https://github.com/cdev-tux/q3lite/issues) to describe what your planning to write so that it can be discussed before you spend time programming.
 
