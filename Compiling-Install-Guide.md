@@ -125,7 +125,7 @@
   7. Don't forget to copy the pak0.pk3 file from your full version of Quake3 (or Steam/GOG version) to:
  `/usr/local/games/quake3/baseq3`.
 
-  8. If you chose not to download and install the updated pak files during installation, then you'll need to download them and install manually. The pak files can be downloaded from http://ioquake3.org/extras/patch-data/. Place the downloaded files in:
+  8. If you chose not to download and install the updated pak files during installation, then you'll need to download them and install manually. The pak files can be downloaded from http://ioquake3.org/extras/patch-data/. Place the downloaded files in:  
  `/usr/local/games/quake3/baseq3`.
 
 #### Troubleshooting  
