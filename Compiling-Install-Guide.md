@@ -149,6 +149,7 @@ If using Raspbian Lite you can enter at the command prompt: `sudo q3lite`. To ru
 
   ```
   cd /usr/src/q3lite
+
   sudo ./make-raspberrypi.sh install
   ```
   This will recopy the SDL2 dynamic libraries from the source code directory to `/usr/local/lib/q3lite` if `Q3LITE_INSTALL_SDL=1` in the make-raspberrypi.sh script, which is the default. The Q3lite game binary will use these SDL2 libraries instead of the ones in the system directory `/usr/local/lib`.  This comes in handy when you want to run Q3lite with it's compatible SDL2 libraries while having a different SDL2 version installed for other games to use.  
