@@ -142,7 +142,7 @@ If using Raspbian Lite you can enter at the command prompt: `sudo q3lite`. To ru
   &nbsp; &nbsp;Compiling and installing SDL2 isn't necessary unless you wish to try a different version. By default Q3lite installs dynamic SDL2 libraries in `/usr/local/lib/q3lite`. The Quake3 game binary will look there first to find the SDL2 libraries it requires.  If SDL2 libraries are missing or the directory doesn't exist then the Quake3 binary will look in the default system directory `/usr/local/lib`. This is where SDL2 libraries get installed when you compile them from source code.  So if you want Q3lite to use SDL2 libraries that you compile then you can simply rename the `/usr/local/lib/q3lite` directory to something like `/usr/local/lib/q3lite_bak`.
 
   ```
-  mv /usr/local/lib/q3lite /usr/local/lib/q3lite_bak
+  sudo mv /usr/local/lib/q3lite /usr/local/lib/q3lite_bak
   ```
 
   If you rename or delete the `/usr/local/lib/q3lite` directory and you haven't compiled SDL2 yet then Q3lite won't run, so be aware of that.  Q3lite can reinstall the SDL2 dynamic libraries at any time by running the make-raspberrypi.sh script with the install argument.  Change directory to the Q3lite source code directory, which from the previous example is:
@@ -211,7 +211,7 @@ If using Raspbian Lite you can enter at the command prompt: `sudo q3lite`. To ru
   7. Compile SDL2 using all four processor cores.  Omit the -j4 flag if using a
        processor with one core (Pi 1, Zero or Zero W).
   ```
-  make -j4
+  sudo make -j4
   ```
   8. Install SDL2.
   ```
@@ -223,5 +223,5 @@ If using Raspbian Lite you can enter at the command prompt: `sudo q3lite`. To ru
   ```
   10. You're ready to test your newly compiled version of SDL2. When your done testing you can rename the /usr/local/lib/q3lite_bak directory to it's original name so that Q3lite uses the compatible SDL2-2.0.4 libraries again.
   ```
-  mv /usr/local/lib/q3lite_bak /usr/local/lib/q3lite
+   sudo mv /usr/local/lib/q3lite_bak /usr/local/lib/q3lite
   ```
