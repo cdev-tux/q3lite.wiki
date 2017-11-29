@@ -182,13 +182,13 @@ If using Raspbian Lite you can enter at the command prompt: `sudo q3lite`. To ru
   sudo tar -xvf SDL2-2.0.4.tar.gz
   ```
 
-       Change the ownership/group of SDL2 source files to root:root.
+  Change the ownership/group of SDL2 source files to root:root.
 
   ```
   sudo chown -R root:root SDL2-2.0.4
   ```
 
-       Change to that subdirectory.
+  Change to that subdirectory.
 
   ```
   cd /usr/src/SDL2-2.0.4
