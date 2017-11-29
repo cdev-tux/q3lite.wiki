@@ -6,46 +6,46 @@
 
 #### Compiling Q3lite  
   1. Make sure that you have all Raspbian updates installed.  The compile may fail if you don't have all of the updates. Your Pi will need to be connected to the Internet to install these. Enter in a terminal, one line at a time:
-  ```
+```
      sudo apt-get update && sudo apt-get upgrade && sudo apt-get dist-upgrade
 
      sudo rpi-update
 
      sudo reboot
-  ```
+```
 
   2. Verify that you have these prerequisites installed before compiling. Copy and paste all of the text below into a terminal:
-     ```
+```
      sudo apt-get update && sudo apt-get install git libasound2-dev \
                 libudev-dev libibus-1.0-dev libevdev-dev libdbus-1-dev \
                 fcitx-libs-dev xinput
-     ```
+```
   3. Change to the directory you wish to compile in such as `/usr/src`.
-     ```
+```
      cd /usr/src
-     ```
+```
   4. Clone the Q3lite repository to your local drive with git.
-     ```
+```
      sudo git clone https://github.com/cdev-tux/q3lite.git
-     ```
+```
   5. You'll now have a subdirectory `/usr/src/q3lite`, change directory to that.
-     ```
+```
      cd /usr/src/q3lite
-     ```
+```
   6. The default code branch is the stable branch `master`. If you wish to compile that branch then proceed to the  next step. If you want to compile the latest code branch `dev`, then you'll need to change to that branch:
-     ```
+```
      sudo git checkout dev
-     ```
+```
   7. Run the make-raspberrypi.sh script as root.
-     ```
+```
      sudo ./make-raspberrypi.sh
-     ```
+```
   8. When the compile process completes it's time for a little dance. You can proceed to the Installation section below.
 
   The following variables may be set in the make-raspberrypi.sh script (or the
   make-script for your platform) to change compile options:
 
-  ```
+```
     CFLAGS               - use this for custom CFLAGS
     V                    - set to show cc command line when building
     DEFAULT_BASEDIR      - extra path to search for baseq3 and such
@@ -93,7 +93,7 @@
 
     Q3LITE_INSTALL_SDL   - Have Q3lite install SDL2 dynamic libraries,
                             eliminating the need to compile or preinstall SDL2
-  ```
+```
 &nbsp;
   ---
 &nbsp;
@@ -108,14 +108,14 @@
 
   3. Change to the Q3lite source directory, which is `/usr/src/q3lite` from the
      previous example. In a terminal enter:
-     ```
+```
      cd /usr/src/q3lite
-     ```
+```
   4. Run the make-raspberrypi.sh script as root with the install argument.
 
-  ```
-  sudo ./make-raspberrypi.sh install
-  ```
+```
+     sudo ./make-raspberrypi.sh install
+```
   5. Follow the interactive install script prompts. Your Pi will need to be connected to the Internet if you want the   installer to download and install the updated pak files from the Quake3 Point Release. You'll need to agree to the id Software EULA before the updated pak files will be installed.
 
 <img src="https://raw.githubusercontent.com/cdev-tux/q3lite/master/misc/q3lite/img/app_menu.jpg" width="345" align="right" style="margin-left:15px;margin-top:40px" alt="App Menu">
@@ -141,63 +141,64 @@ If using Raspbian Lite you can enter at the command prompt: `sudo q3lite`. To ru
 
   &nbsp; &nbsp;Compiling and installing SDL2 isn't necessary unless you wish to try a different version. By default Q3lite installs dynamic SDL2 libraries in `/usr/local/lib/q3lite`. The Quake3 game binary will look there first to find the SDL2 libraries it requires.  If SDL2 libraries are missing or the directory doesn't exist then the Quake3 binary will look in the default system directory `/usr/local/lib`. This is where SDL2 libraries get installed when you compile them from source code.  So if you want Q3lite to use SDL2 libraries that you compile then you can simply rename the `/usr/local/lib/q3lite` directory to something like `/usr/local/lib/q3lite_bak`.
 
-  ```
+```
   sudo mv /usr/local/lib/q3lite /usr/local/lib/q3lite_bak
-  ```
+```
 
   If you rename or delete the `/usr/local/lib/q3lite` directory and you haven't compiled SDL2 yet then Q3lite won't run, so be aware of that.  Q3lite can reinstall the SDL2 dynamic libraries at any time by running the make-raspberrypi.sh script with the install argument.  Change directory to the Q3lite source code directory, which from the previous example is:
 
-  ```
+```
   cd /usr/src/q3lite
 
   sudo ./make-raspberrypi.sh install
-  ```
+```
   This will recopy the SDL2 dynamic libraries from the source code directory to `/usr/local/lib/q3lite` if `Q3LITE_INSTALL_SDL=1` in the make-raspberrypi.sh script, which is the default. The Q3lite game binary will use these SDL2 libraries instead of the ones in the system directory `/usr/local/lib`.  This comes in handy when you want to run Q3lite with it's compatible SDL2 libraries while having a different SDL2 version installed for other games to use.  
 &nbsp;  
   **Let's Start Compiling**
 
   1. If you already installed SDL2 by typing `sudo apt-get install libsdl2-dev` previously you'll need to remove it. The SDL2 libraries in the Raspbian repositories won't work with Q3lite. Enter in a terminal, one line at a time:
 
-  ```
-  sudo apt-get remove -y --force-yes libsdl2-dev
+```
+     sudo apt-get remove -y --force-yes libsdl2-dev
 
-  sudo apt-get autoremove -y
-  ```
+     sudo apt-get autoremove -y
+```
   2. Install SDL2 build dependencies if you haven't already.  Note that these are the same prerequisites as Q3lite requires with the addition of the "debhelper" package at the end of the list. Copy and paste all of the text below into a terminal:
 
-  ```
-  sudo apt-get update && sudo apt-get install git libasound2-dev \
+```
+     sudo apt-get update && sudo apt-get install git libasound2-dev \
                libudev-dev libibus-1.0-dev libevdev-dev libdbus-1-dev \
                fcitx-libs-dev xinput debhelper
-  ```
+```
   3. Q3lite **requires SDL2 2.0.4** compiled with the configure options shown below. **At this time there's an incompatibility issue with Q3lite and SDL2 version 2.0.5 and newer.** You can experiment with other versions of SDL2, however with some versions such as 2.0.5 you won't be able to type text into the Quake3 player console after a single player skirmish, so exercise caution. Some of the compatibility issues are very subtle, so for the time being we'll use 2.0.4 until a solution is found.
 
   4. Change to the directory you wish to compile in such as `/usr/src`.
-  ```
-  cd /usr/src
-  ```
+
+```
+     cd /usr/src
+```
 
   5. Download the [SDL2 2.0.4 source code](https://www.libsdl.org/release/SDL2-2.0.4.tar.gz) and save the file to `/usr/src`. Uncompress the SDL2-2.0.4.tar.gz archive so that you have a subdirectory such as `/usr/src/SDL2-2.0.4`.
-  ```
-  sudo tar -xvf SDL2-2.0.4.tar.gz
-  ```
+```
+     sudo tar -xvf SDL2-2.0.4.tar.gz
+```
 
-  Change the ownership/group of SDL2 source files to root:root.
+      Change the ownership/group of SDL2 source files to root:root.
 
-  ```
-  sudo chown -R root:root SDL2-2.0.4
-  ```
+```
+     sudo chown -R root:root SDL2-2.0.4
+```
 
-  Change to that subdirectory.
+      Change to that subdirectory.
 
-  ```
-  cd /usr/src/SDL2-2.0.4
-  ```
+```
+     cd /usr/src/SDL2-2.0.4
+```
 
-  6. Enter the configure options in a terminal to create settings for the compile:
+  6. Enter the configure options in a terminal to create settings for the compile. Copy and paste all of the text below into a terminal:
 
-  ```
-  ./configure --host=arm-raspberry-linux-gnueabihf \
+```
+     ./configure --host=arm-raspberry-linux-gnueabihf \
                  --enable-alsa \
                  --disable-alsa-shared \
                  --disable-pulseaudio \
@@ -207,22 +208,22 @@ If using Raspbian Lite you can enter at the command prompt: `sudo q3lite`. To ru
                  --disable-video-x11 \
                  --disable-video-vivante \
                  --disable-video-opengl
-  ```
+```
 
   7. Compile SDL2 using all four processor cores.  Omit the -j4 flag if using a
-       processor with one core (Pi 1, Zero or Zero W).
-  ```
-  sudo make -j4
-  ```
+     processor with one core (Pi 1, Zero or Zero W).
+```
+     sudo make -j4
+```
   8. Install SDL2.
-  ```
-  sudo make install
-  ```
+```
+     sudo make install
+```
   9. Verify the installed version of SDL2 with:
-  ```
-  sdl2-config --version
-  ```
-  10. You're ready to test your newly compiled version of SDL2. When your done testing you can rename the /usr/local/lib/q3lite_bak directory to it's original name so that Q3lite uses the compatible SDL2-2.0.4 libraries again.
-  ```
-   sudo mv /usr/local/lib/q3lite_bak /usr/local/lib/q3lite
-  ```
+```
+     sdl2-config --version
+```
+  10. You're ready to test your newly compiled version of SDL2. When your done testing you can rename the `/usr/local/lib/q3lite_bak` directory to it's original name so that Q3lite uses the compatible SDL2-2.0.4 libraries again.
+```
+     sudo mv /usr/local/lib/q3lite_bak /usr/local/lib/q3lite
+```
