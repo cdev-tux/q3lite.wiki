@@ -4,6 +4,15 @@
 ### What is Q3lite?
 &nbsp; &nbsp; **Q3lite** is an updated [id Tech 3](https://en.wikipedia.org/wiki/Id_Tech_3) game engine for embedded Linux systems. The project was created to provide a lightweight game engine for use with low-end processors like those used in Single Board Computers, tablets, development boards, smart phones and more. Q3lite uses a custom [OpenGL ES](https://www.khronos.org/opengles) renderer; the standard for embedded accelerated 3D graphics. The project intends to stay in sync with the updated Quake III Arena engine while adding useful new features that enhance the game experience for both players and server administrators.  The long term plan is to put the code on a diet to improve performance on low-end embedded processors, hence the name Q3lite.
 
+### Platforms
+
+  * Raspberry Pi Zero, Zero W
+  * Raspberry Pi 1 Model A+, B, B+ w/512 MB Memory
+  * Raspberry Pi 2
+  * Raspberry Pi 3
+  * Pi platforms are supported on Raspbian Desktop and Raspbian Lite
+  * Other platforms are under development
+
 ### Features
 
 <img src="https://raw.githubusercontent.com/cdev-tux/q3lite/master/misc/q3lite/img/app_menu.jpg" width="345" align="right" style="margin-left:10px;margin-top:8px" alt="App Menu">
