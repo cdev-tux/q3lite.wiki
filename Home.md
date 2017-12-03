@@ -47,6 +47,7 @@
   * [Custom Quake III Arena maps](https://lvlworld.com/)
   * [GtkRadiant Quake3 map editor](https://icculus.org/gtkradiant/)
   * [XQF Game Server Browser](https://xqf.github.io/en)
+  * [Installing a Quake III Arena dedicated server](https://github.com/roguephysicist/q3a-server)
   * [Quake III Beginner's Guide](https://www.quake3world.com/q3guide/guide.html)
   * [Quake 3 Smoothness Guide](http://www.mikemartin.co/gaming_guides/quake3_smoothness_guide)
   * [FPS Tweak Commands](https://web.archive.org/web/20150428120157/http://planetquake3.net/tweak/fps_commands.html)
