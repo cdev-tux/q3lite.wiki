@@ -7,6 +7,10 @@
 
 &nbsp; &nbsp; As the sole maintainer of the Q3lite project, I have limited time to commit to the project, no pun intended. I don't get paid for working on this, it's just a mix of hobbies so please keep that in mind if you don't get a response right away. If your pull request ends up not getting merged, your understanding is appreciated. Many factors go into deciding what to add to a project and sometimes in the end it's just personal preference. **You're ideas and contributions are greatly appreciated!**
 
+### Issues tracker
+
+Please use the [Issues tracker](https://github.com/cdev-tux/q3lite/issues) to report serious issues with the game. I'll try to fix issues as my time and expertise permit. Please avoid using the Issues tracker for non-critical issues with the wiki, typo's, minor quirks with the game, etc. I would like to deal with any small issues that come up but my limited time means that I can't respond to to the Issues tracker on a daily or weekly basis. Your understanding and cooperation are appreciated.
+
 ### Submitting Code Changes
 
 Please submit patches as a GitHub pull request. New features and minor bug fixes will be added to the `dev` branch, with major bug fixes added to the `master` branch.
