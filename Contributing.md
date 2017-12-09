@@ -9,7 +9,7 @@
 
 ### Issues tracker
 
-Please use the [Issues tracker](https://github.com/cdev-tux/q3lite/issues) to report serious issues with the game. I'll try to fix issues as my time and expertise permit. Please avoid using the Issues tracker for non-critical issues with the wiki, typo's, minor quirks with the game, etc. I would like to deal with any small issues that come up but my limited time means that I can't respond to to the Issues tracker on a daily or weekly basis. Your understanding and cooperation are appreciated.
+Please use the [Issues tracker](https://github.com/cdev-tux/q3lite/issues) to report issues with the game. I'll try to fix those issues as my time and expertise permit. Please avoid using the Issues tracker for non-critical issues with the wiki, typo's, etc. Your understanding and cooperation are appreciated.
 
 ### Submitting Code Changes
 
