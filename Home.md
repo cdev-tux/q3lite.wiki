@@ -27,6 +27,7 @@
   * Uninstaller included for removing installation if desired.
   * Includes all files and step by step instructions to run a dedicated server from the applications menu or as a systemd service at boot time.
   * Timedemo four runs at ~140 fps on a Pi 3 at 720P (without overclocking).
+  * Also includes a desktop Remote Console (rcon) application to send console commands to the background server.
 
 ### Getting Started
 
