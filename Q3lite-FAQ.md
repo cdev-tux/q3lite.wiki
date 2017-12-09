@@ -90,6 +90,8 @@ To launch a server on the command line enter:
 
 Note that the server will shut down automatically if you log out.  To prevent this you can run the server as a background service; see details in the next section.
 
+If you decide to run a Q3lite server on the Internet, then you should set up a suitable firewall to protect the server. Instructions for setting up a firewall are outside the scope of this wiki, so you'll need to research that. The Q3lite server.cfg file is configured by default to launch a LAN server which won't ping the master server and isn't visible on the Internet.
+
 ##### 1.9 - How do I launch a dedicated server in the background?  
 
 The systemd service file "q3lite_ded.service" is automatically installed by the Q3lite installer, but is disabled by default. You can use the "q3admin" program to |Start|Stop|Get Status|Start at Boot|Start a Logfile| for the background server. To run q3admin, enter in a terminal:
@@ -125,6 +127,8 @@ To disable the background server from launching at boot time, enter:
 To launch a read-only logfile console for the background server, enter:
 
 &nbsp; &nbsp; `q3admin showlog`
+
+As mentioned above, if you decide to run a Q3lite server on the Internet, then you should set up a suitable firewall to protect the server. Instructions for setting up a firewall are outside the scope of this wiki, so you'll need to research that. The Q3lite server.cfg file is configured by default to launch a LAN server which won't ping the master server and isn't visible on the Internet.
 
 &nbsp;
 
