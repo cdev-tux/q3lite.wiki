@@ -118,18 +118,22 @@
 ```
   5. Follow the interactive install script prompts. Your Pi will need to be connected to the Internet if you want the   installer to download and install the updated pak files from the Quake3 Point Release. You'll need to agree to the id Software EULA before the updated pak files will be installed.
 
+  6. After the install completes it's time for a reboot.
+```
+     sudo reboot
+```
 <img src="https://raw.githubusercontent.com/cdev-tux/q3lite/master/misc/q3lite/img/app_menu.jpg" width="345" align="right" style="margin-left:15px;margin-top:40px" alt="App Menu">
 
-  6. You can launch Q3lite from the applications menu located in the Games section or by right-clicking on the  applications menu icon for Q3lite and choosing "Add to desktop" to create a desktop launch icon.  
+  7. You can launch Q3lite from the applications menu located in the Games section or by right-clicking on the  applications menu icon for Q3lite and choosing "Add to desktop" to create a desktop launch icon.  
 If using Raspbian Lite you can enter at the command prompt: `sudo q3lite`. To run a timedemo, enter at the command prompt: `sudo q3lite timedemo`. To run a dedicated server, you can enter: `sudo q3lite-ded`.
 
-  7. Don't forget to copy the pak0.pk3 file from your full version of Quake3 (or Steam/GOG version) to:
+  8. Don't forget to copy the pak0.pk3 file from your full version of Quake3 (or Steam/GOG version) to:
  `/usr/local/games/quake3/baseq3`.
 
-  8. If you chose not to download and install the updated pak files during installation, then you'll need to download them and install manually. The pak files can be downloaded from http://ioquake3.org/extras/patch-data/. Place the downloaded files in:  
+  9. If you chose not to download and install the updated pak files during installation, then you'll need to download them and install manually. The pak files can be downloaded from http://ioquake3.org/extras/patch-data/. Place the downloaded files in:  
  `/usr/local/games/quake3/baseq3`.
 
-  9. For additional information such as how to run a background server, see the [[Q3lite FAQ|Q3lite-FAQ]].
+  10. For additional information such as how to run a background server, see the [[Q3lite FAQ|Q3lite-FAQ]].
 
 #### Troubleshooting  
 
