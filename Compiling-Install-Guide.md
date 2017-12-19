@@ -2,7 +2,8 @@
 ## <div style="text-align:center">Compiling and Installation Guide </div><BR CLEAR=”left” />
 
 
-&nbsp; &nbsp; Q3lite can install SDL2 dynamic libraries during installation, so there's no need to compile or preinstall SDL2. You can also choose to compile SDL2 yourself and tell Q3lite to use the installed libraries. See the section below entitled "Compiling SDL2 From Source Code" for details. Please keep in mind that Q3lite is currently compatible with SDL2-2.0.4 only. Newer versions of SDL2 will have subtle issues due to incompatibilities with the Q3lite OpenGL ES 1.1 renderer.
+&nbsp; &nbsp; Q3lite can install SDL2 dynamic libraries during installation, so there's no need to compile or preinstall SDL2. You can also choose to compile SDL2 yourself and tell Q3lite to use the installed libraries. See the section below entitled "Compiling SDL2 From Source Code" for details. Please keep in mind that Q3lite is currently compatible with SDL2-2.0.4 only. Newer versions of SDL2 will have subtle issues due to incompatibilities with the Q3lite OpenGL ES 1.1 renderer.  
+&nbsp; &nbsp; Q3lite uses the Broadcom video driver; use with other drivers is unsupported.
 
 #### Compiling Q3lite  
   1. Make sure that you have all Raspbian updates installed.  The compile may fail if you don't have all of the updates. Your Pi will need to be connected to the Internet to install these. Enter in a terminal, one line at a time:
@@ -137,6 +138,7 @@ If using Raspbian Lite you can enter at the command prompt: `sudo q3lite`. To ru
 
 #### Troubleshooting  
 
+   If you experience trouble during the compiling or installation steps that you can't work around, try testing on a different SD card with a fresh Raspbian image. It's possible that other installed packages, drivers or settings are interfering with the compiling/installation. These steps have been tested many times without issues on fresh Raspbian Desktop/Lite installs on Jessie and Stretch. If deviations to the above steps are made then it's likely that issues will arise.
   If you launch Q3lite and it doesn't start up, check `~/.q3a/baseq3/crashlog.txt` for error messages. You can also launch Q3lite from a terminal with `sudo q3lite` to see additional error messages after the game runs. If you get to a black screen during the game or after it closes, you can return to the desktop by pressing `Ctrl+Alt+F1` then `Ctrl+Alt+F7`. If running Raspbian Lite you can press `Ctrl+Alt+F2` then `Ctrl+Alt+F1` to get back to tty1. If your keyboard and mouse don't function, simply unplug them for a few seconds and plug them back in. You can then close any error windows on the desktop if it's running. If you have any other issues always check the  
  `~/.q3a/baseq3/crashlog.txt` for error messages.
 
