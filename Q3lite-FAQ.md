@@ -190,7 +190,7 @@ pi@raspberrypi:~ $ xinput
     ↳ NOVATEK Kensington U+P Keyboard         	id=6	[slave  keyboard (3)]
     ↳ NOVATEK Kensington U+P Keyboard         	id=7	[slave  keyboard (3)]
 ```
-You need to make a list if device id's, adding the id number for each line that does NOT contain the word "Virtual". So you'll need to disable device id's 8, 6, and 7 in the above example. To manually set the keyboard id's to disable open the `/usr/local/bin/q3lite` script and change the line that pertains to xinput:
+You need to make a list of device id's, adding the id number for each line that does NOT contain the word "Virtual". So you'll need to disable device id's 8, 6, and 7 in the above example. To manually set the keyboard id's to disable open the `/usr/local/bin/q3lite` script and change the line that pertains to xinput:
 
 &nbsp; &nbsp; `xinput_id=""`
 
