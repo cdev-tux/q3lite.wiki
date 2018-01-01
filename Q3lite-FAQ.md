@@ -239,7 +239,7 @@ When Q3lite runs it will automatically determine which architecture it's running
 ##### 2.9 - How can I improve game performance?  
   * Close unnecessary applications and background processes.
   * Edit your /boot/config.txt file and add the following line to the end of the file:  
-    framebuffer_depth=16  
+    `framebuffer_depth=16`  
     Even though this is supposed to be the default, it added ~5 fps during timedemo benchmarking.
   * Lower your game resolution and video settings. 720P resolution seems to be the point where you begin to get diminishing returns on a Pi 3. Below that resolution, the game appears to begin being CPU bound. This will vary with different architectures and system settings.
   * Consider adding an I2S interface sound board. The Pimoroni pHAT DAC offers better sound than on-board, and was good for a ~2.5 fps increase during testing.  This isn't an endorsement, just what was observed during use on my system. Other similar boards may offer an increase or decrease in performance. I tested a $5 generic USB sound board and lost 5-7 fps, so I wouldn't recommend those. Test sound boards at your own expense and risk, I don't guarantee any results.
