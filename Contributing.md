@@ -27,7 +27,8 @@ You can help the project out by installing and testing the code, and using the I
 
 ##### Client Features
 
-  * Improve/optimize the [OpenGL ES](https://www.khronos.org/opengles) renderer.
+  * Improve/optimize the [OpenGL ES](https://www.khronos.org/opengles) renderer. This would include adding support for the open source Mesa driver.  
+I didn't write the renderer code used in Q3lite, so I'm unable to modify or optimize it. Please use the Issues Tracker if you would like to help.  I can add support to the compile/installation script if someone else can modify/optimize the renderer.
   * Display ping - show actual player ping above lag-o-meter, controlled by a cvar.
 
 ##### Server Features
