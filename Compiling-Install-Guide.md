@@ -3,7 +3,7 @@
 
 
 &nbsp; &nbsp; Q3lite can install SDL2 dynamic libraries during installation, so there's no need to compile or preinstall SDL2. You can also choose to compile SDL2 yourself and tell Q3lite to use the installed libraries. See the section below entitled "Compiling SDL2 From Source Code" for details. Please keep in mind that Q3lite is currently compatible with SDL2-2.0.4 only. Newer versions of SDL2 will have subtle issues due to incompatibilities with the Q3lite OpenGL ES 1.1 renderer.  
-&nbsp; &nbsp; Q3lite uses the Broadcom video driver; use with other drivers is unsupported.
+&nbsp; &nbsp; Although Q3lite currently supports the Broadcom video driver, you can help add support for the open source Mesa driver. Please see the [[Contributing Guide|Contributing]] for details.
 
 #### Compiling Q3lite  
   1. Make sure that you have all Raspbian updates installed.  The compile may fail if you don't have all of the updates. Your Pi will need to be connected to the Internet to install these. Enter in a terminal, one line at a time:
