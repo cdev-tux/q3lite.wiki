@@ -128,8 +128,11 @@
   7. You can launch Q3lite from the applications menu located in the Games section or by right-clicking on the  applications menu icon for Q3lite and choosing "Add to desktop" to create a desktop launch icon.  
 If using Raspbian Lite you can enter at the command prompt: `sudo q3lite`. To run a timedemo, enter at the command prompt: `sudo q3lite timedemo`. To run a dedicated server, you can enter: `sudo q3lite-ded`.
 
-  8. Don't forget to copy the pak0.pk3 file from your full version of Quake3 (or Steam/GOG version) to:
- `/usr/local/games/quake3/baseq3`.
+  8. Don't forget to copy the pak0.pk3 file from your **full** version of Quake3 (or Steam/GOG version) to:
+ `/usr/local/games/quake3/baseq3`.  
+The pak0.pk3 file from the demo version of Quake3 may or may not work with ioquake3.  The ioquake3 wiki has information on the modifications necessary to get it to work: 
+http://wiki.ioquake3.org/Players_Guide#Using_Demo_Data_Files  
+I haven't tried this so I don't know if it will work.
 
   9. If you chose not to download and install the updated pak files during installation, then you'll need to download them and install manually. The pak files can be downloaded from http://ioquake3.org/extras/patch-data/. Place the downloaded files in:  
  `/usr/local/games/quake3/baseq3`.
