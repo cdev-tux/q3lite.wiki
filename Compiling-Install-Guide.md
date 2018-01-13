@@ -5,7 +5,7 @@
 &nbsp; &nbsp; Q3lite can install SDL2 dynamic libraries during installation, so there's no need to compile or preinstall SDL2. You can also choose to compile SDL2 yourself and tell Q3lite to use the installed libraries. See the section below entitled "Compiling SDL2 From Source Code" for details. Please keep in mind that Q3lite is currently compatible with SDL2-2.0.4 only. Newer versions of SDL2 will have subtle issues due to incompatibilities with the Q3lite OpenGL ES 1.1 renderer.  
 &nbsp; &nbsp; Although Q3lite currently supports the Broadcom video driver, you can help add support for the open source Mesa driver. Please see the [[Contributing Guide|Contributing]] for details.
 
-#### Compiling Q3lite  
+### Compiling Q3lite  
   1. Make sure that you have all Raspbian updates installed.  The compile may fail if you don't have all of the updates. Your Pi will need to be connected to the Internet to install these. Enter in a terminal, one line at a time:
 ```
      sudo apt-get update && sudo apt-get upgrade && sudo apt-get dist-upgrade
@@ -99,7 +99,7 @@
   ---
 &nbsp;
 
-#### Installation  
+### Installation  
 
 &nbsp; &nbsp; Q3lite uses an interactive installer to automate the installation. The script has been tested with Raspbian Jessie Desktop/Lite as well as Raspbian Stretch Desktop/Lite, and may work with other Linux distributions.  The make-raspberrypi.sh script is well commented so it should be straightforward to adapt it to a different OS.
   1. **Make sure that all of your data is backed up before installing.**
@@ -139,13 +139,13 @@ I haven't tried this so I don't know if it will work.
 
   10. For additional information such as how to run a background server, see the [[Q3lite FAQ|Q3lite-FAQ]].
 
-#### Troubleshooting  
+### Troubleshooting  
 
 &nbsp; &nbsp; If you experience trouble during the compiling or installation steps that you can't work around, try testing on a different SD card with a fresh Raspbian image. It's possible that other installed packages, drivers or settings are interfering with the compiling/installation. These steps have been tested many times without issues on fresh Raspbian Desktop/Lite installs on Jessie and Stretch. If deviations to the above steps are made then it's likely that issues will arise.  
 &nbsp; &nbsp; If you launch Q3lite and it doesn't start up, check `~/.q3a/baseq3/crashlog.txt` for error messages. A common cause of Q3lite not starting is that the pak0.pk3 file from the original full version of Quake III Arena is missing or corrupt. You can also launch Q3lite from a terminal with `sudo q3lite` to see additional error messages after the game runs. If you get to a black screen during the game or after it closes, you can return to the desktop by pressing `Ctrl+Alt+F1` then `Ctrl+Alt+F7`. If running Raspbian Lite you can press `Ctrl+Alt+F2` then `Ctrl+Alt+F1` to get back to tty1. If your keyboard and mouse don't function, simply unplug them for a few seconds and plug them back in. You can then close any error windows on the desktop if it's running. If you have any other issues always check the  
  `~/.q3a/baseq3/crashlog.txt` for error messages.  
-&nbsp; &nbsp; If you're still having issues you may want to try the latest development version of Q3lite.  You can check your current Q3lite version number by pulling down the in-game console and verifying the version number in the lower right corner. You can also verify the latest Git commit number by changing to the Q3lite source code directory and entering in a terminal: `git log`.  
-&nbsp; &nbsp; If the above steps don't solve your issue then you can ask for help in the Q3lite thread on the [Raspberry Pi forums](https://www.raspberrypi.org/forums/viewtopic.php?f=78&t=198680). Additionally, you can use the [Issues tracker](https://github.com/cdev-tux/q3lite/issues) to report the issue. Try to provide as much information about your installation and issue as possible, such as:  
+&nbsp; &nbsp; If you're still having issues you may want to try the latest development version of Q3lite.  You can check your current Q3lite version number by pulling down the in-game console and verifying the version number in the lower right corner. You can also verify the latest Git commit number by changing to the Q3lite source code directory and entering in a terminal: `git log`. Also see the [[Q3lite FAQ|Q3lite-FAQ]] to find tips on solving common issues.  
+&nbsp; &nbsp; If the above steps don't solve your issue then you can ask for help in the Q3lite thread on the [Raspberry Pi forums](https://www.raspberrypi.org/forums/viewtopic.php?f=78&t=198680). Additionally, you can use the [Issues tracker](https://github.com/cdev-tux/q3lite/issues) to report the problem. Try to provide as much information about your installation and issue as possible, such as:  
   * Operating System, Raspbian Desktop or Raspbian Lite, and OS image release date.
   * Q3lite version or latest Git commit number (the first seven digits are enough to identify the Git commit).
   * Whether this is a fresh Raspbian install or not.
@@ -153,12 +153,14 @@ I haven't tried this so I don't know if it will work.
   * Try to describe the issue in detail.
   * Any other information that you feel is relevant to the problem.  
 
-It's difficult to troubleshoot problems remotely, so your patience is greatly appreciated.
-
-  ---
+**It's difficult to troubleshoot problems remotely, so your patience is greatly appreciated.**  
 &nbsp;
 
-  #### Compiling SDL2 From Source Code  
+  ---
+
+&nbsp;
+
+### Compiling SDL2 From Source Code  
 
   &nbsp; &nbsp;Compiling and installing SDL2 isn't necessary unless you wish to try a different version. By default Q3lite installs dynamic SDL2 libraries in `/usr/local/lib/q3lite`. The Quake3 game binary will look there first to find the SDL2 libraries it requires.  If SDL2 libraries are missing or the directory doesn't exist then the Quake3 binary will look in the default system directory `/usr/local/lib`. This is where SDL2 libraries get installed when you compile them from source code.  So if you want Q3lite to use SDL2 libraries that you compile then you can simply rename the `/usr/local/lib/q3lite` directory to something like `/usr/local/lib/q3lite_bak`.
 
