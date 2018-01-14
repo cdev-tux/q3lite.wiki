@@ -217,7 +217,7 @@ I haven't tried this so I don't know if it will work.
      cd /usr/src/SDL2-2.0.4
 ```
 
-  6. Enter the configure options in a terminal to create settings for the compile. The configure options below pertain to SDL2-2.0.4 only, newer versions of SDL2 may require different options to compile correctly. Copy and paste all of the text below into a terminal:
+  6. Enter the configure options in a terminal to create settings for the compile. The configure options below pertain to SDL2-2.0.4 only, newer versions of SDL2 may require different options to compile correctly. Copy and paste all of the text below into a terminal, then press Enter:
 
 ```
      ./configure --host=arm-raspberry-linux-gnueabihf \
