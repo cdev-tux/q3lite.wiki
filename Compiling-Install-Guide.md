@@ -45,7 +45,7 @@
 ```
      sudo ./make-raspberrypi.sh
 ```
-  9. When the compile process completes it's time for a little dance. You can proceed to the **Installation** section below.  
+  9. Once the compile process is complete you can proceed to the **Installation** section below to finish the install.  
 
 &nbsp;
 
@@ -62,7 +62,6 @@
     BUILD_GAME_SO        - build the game shared libraries
     BUILD_GAME_QVM       - build the game qvms
     BUILD_STANDALONE     - build binaries suited for stand-alone games
-    BUILD_AUTOUPDATER    - build the autoupdater binaries
     SERVERBIN            - rename 'q3ded' server binary
     CLIENTBIN            - rename 'quake3' client binary
     USE_RENDERER_DLOPEN  - build and use the renderer in a library
@@ -100,8 +99,11 @@
     Q3LITE_INSTALL_SDL   - Have Q3lite install SDL2 dynamic libraries,
                             eliminating the need to compile or preinstall SDL2
 ```
+
 &nbsp;
+
   ---
+
 &nbsp;
 
 ### Installation  
