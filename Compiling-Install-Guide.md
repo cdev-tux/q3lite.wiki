@@ -146,7 +146,7 @@ I haven't tried this so I don't know if it will work.
 &nbsp; &nbsp; If you're still having issues you may want to try the latest development version of Q3lite.  You can check your current Q3lite version number by pulling down the in-game console and verifying the version number in the lower right corner. You can also verify the latest Git commit number by changing to the Q3lite source code directory and entering in a terminal: `git log`. Also see the [[Q3lite FAQ|Q3lite-FAQ]] to find tips on solving common issues.  
 &nbsp; &nbsp; If the above steps don't solve your issue then you can ask for help in the Q3lite thread on the [Raspberry Pi forums](https://www.raspberrypi.org/forums/viewtopic.php?f=78&t=198680). Additionally, you can use the [Issues tracker](https://github.com/cdev-tux/q3lite/issues) to report the problem. Try to provide as much information about your installation and issue as possible, such as:  
   * Operating System, Raspbian Desktop or Raspbian Lite, and OS image release date.
-  * Q3lite version or latest Git commit number (the first seven digits are enough to identify the Git commit).
+  * Q3lite version or latest Git commit number (the first seven digits or so are enough to identify the Git commit).
   * Whether this is a fresh Raspbian install or not.
   * Any major software changes or additions to the OS.
   * Try to describe the issue in detail.
