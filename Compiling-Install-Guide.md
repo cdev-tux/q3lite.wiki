@@ -139,7 +139,7 @@ If using Raspbian Lite you can enter at the command prompt: `sudo q3lite`. To ru
  `/usr/local/games/quake3/baseq3`.  
 The pak0.pk3 file from the demo version of Quake3 may or may not work with ioquake3.  The ioquake3 wiki has information on the modifications necessary to get it to work: 
 http://wiki.ioquake3.org/Players_Guide#Using_Demo_Data_Files  
-I haven't tried this so I don't know if it will work.
+I haven't tried this so I don't know if it works.
 
   9. If you chose not to download and install the updated pak files during installation, then you'll need to download them and install manually. The pak files can be downloaded from http://ioquake3.org/extras/patch-data/. Place the downloaded files in:  
  `/usr/local/games/quake3/baseq3`.
