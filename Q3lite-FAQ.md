@@ -63,7 +63,7 @@ When a game error occurs, the error window opens on the desktop in x11 and may l
 
 ##### 1.5 - How do I change Q3lite player settings and have them reload automatically?  
 
-Q3lite provides an autoexec.cfg file that you can use to make changes to game settings.  Although this file doesn't contain every last setting, it's a good starting point for building your own custom settings file.  The file is well commented to aid in customizing your settings and is located in the user home directory `~/.q3a/baseq3`.  You can also find an original copy in the Q3lite source directory under `/misc/q3lite/autoexec.cfg`. The file contains a few movement bindings to get you going, but you'll need to set all of your settings here or else remove the movement bindings and set them in-game.  Any movement bindings set in your autoexec.cfg file will override in-game settings.
+Q3lite provides an autoexec.cfg file that you can use to make changes to game settings.  Although this file doesn't contain every last setting, it's a good starting point for building your own custom settings file.  The file is well commented to aid in customizing your settings and is located in the user home directory `~/.q3a/baseq3`.  You can also find an original copy in the Q3lite source directory under `/misc/q3lite/autoexec.cfg`. The file contains a few movement key bindings to get you going, but you'll need to set all of your settings here or else comment out the movement key bindings (place a "//" at the beginning of each line) and set them in the game menu.  Any key bindings set in your autoexec.cfg file will override in-game settings.
 
 
 ##### 1.6 - Where can I get custom Q3 maps for use with Q3lite?  
