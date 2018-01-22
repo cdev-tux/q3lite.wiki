@@ -228,6 +228,10 @@ If that doesn't work try adding the following line to `/boot/config.txt`:
 
 Then reboot for this to take effect.
 
+If you have PulseAudio installed try uninstalling it to see if that fixes the issue.
+
+&nbsp; &nbsp; `sudo apt-get remove pulseaudio`
+
 ##### 2.8 - Can I swap an SD card w/Q3lite from a Pi 1 to a Pi 3 or vice versa?  
 Yes you can but there's a catch. The Pi Zero and Pi 1 share a common processor architecture, while the Pi 2 and Pi 3 share a different architecture.  You'll need to have the binary files for both architectures in your Q3lite game directory, which by default is /usr/local/games/quake3. To do this compile and install Q3lite on one architecture, then power down and move the SD card to the other architecture and compile and install Q3lite again.  You should now have the the following files in your Q3lite game directory:
 `quake3.arm`
