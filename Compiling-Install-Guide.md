@@ -19,7 +19,7 @@
 ```
      sudo apt-get update && sudo apt-get install git libasound2-dev \
                 libudev-dev libibus-1.0-dev libevdev-dev libdbus-1-dev \
-                fcitx-libs-dev xinput
+                fcitx-libs-dev xinput libgbm-dev
 ```
   3. Another reboot is required.
 ```
