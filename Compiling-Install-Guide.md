@@ -17,9 +17,8 @@
 
   2. Verify that you have these prerequisites installed before compiling. Copy and paste all of the text below into a terminal:
 ```
-     sudo apt-get update && sudo apt-get install git libasound2-dev \
-                libudev-dev libibus-1.0-dev libevdev-dev libdbus-1-dev \
-                fcitx-libs-dev xinput libgbm-dev
+     sudo apt-get update && sudo apt-get install git libasound2-dev libudev-dev \
+                 libibus-1.0-dev libevdev-dev libdbus-1-dev xinput
 ```
   3. Another reboot is required.
 ```
@@ -199,9 +198,8 @@ I haven't tried this so I don't know if it works.
   2. Install SDL2 build dependencies if you haven't already.  Note that these are the same prerequisites as Q3lite requires with the addition of the "debhelper" package at the end of the list. Copy and paste all of the text below into a terminal:
 
 ```
-     sudo apt-get update && sudo apt-get install git libasound2-dev \
-               libudev-dev libibus-1.0-dev libevdev-dev libdbus-1-dev \
-               fcitx-libs-dev xinput debhelper
+     sudo apt-get update && sudo apt-get install git libasound2-dev libudev-dev \
+                 libibus-1.0-dev libevdev-dev libdbus-1-dev xinput
 ```
   3. Q3lite **requires SDL2 2.0.4** compiled with the configure options shown below. **At this time there's an incompatibility issue with Q3lite and SDL2 version 2.0.5 and newer.** You can experiment with other versions of SDL2, however with some versions such as 2.0.5 you won't be able to type text into the Quake3 player console after a single player skirmish, so exercise caution. Some of the compatibility issues are very subtle, so for the time being we'll use 2.0.4 until a solution is found.
 
