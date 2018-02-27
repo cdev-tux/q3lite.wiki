@@ -42,6 +42,10 @@
   * [[Q3lite FAQ|Q3lite-FAQ]]  
   * See additional documentation in the sidebar to the upper right.
 
+### Q3lite on the Web
+
+  * [Q3lite - Raspberry Pi forums](https://www.raspberrypi.org/forums/viewtopic.php?f=78&t=198680)
+
 ### Resources/Links
   * [Q3lite Source Code](https://github.com/cdev-tux/q3lite)
   * [Updated pak files from Q3A Point Release](http://ioquake3.org/extras/patch-data/)
