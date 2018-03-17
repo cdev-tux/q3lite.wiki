@@ -49,6 +49,7 @@
 ### Resources/Links
   * [Q3lite Source Code](https://github.com/cdev-tux/q3lite)
   * [Updated pak files from Q3A Point Release](http://ioquake3.org/extras/patch-data/)
+  * [Running Q3lite with the Q3 Demo Data files](https://discourse.ioquake.org/t/what-does-pak0-contain/1097/4)
   * [Custom Quake III Arena maps](https://lvlworld.com/)
   * [GtkRadiant Quake3 map editor](https://icculus.org/gtkradiant/)
   * [XQF Game Server Browser](https://xqf.github.io/en)
