@@ -6,45 +6,48 @@
 &nbsp; &nbsp; Although Q3lite currently supports the Broadcom video driver, you can help add support for the open source Mesa driver. Please see the [[Contributing Guide|Contributing]] for details.
 
 ### Compiling Q3lite  
-  1. Make sure that you have all Raspbian updates installed.  The compile may fail if you don't have all of the updates. Your Pi will need to be connected to the Internet to install these. Enter in a terminal, one line at a time:
+  1. Make sure that you have all Raspbian updates installed.  The compile or installation may fail if you don't have all of the updates. Your Pi will need to be connected to the Internet to install these. Enter the following in a terminal:
 ```
      sudo apt-get update && sudo apt-get upgrade && sudo apt-get dist-upgrade
-
+```
+  2. Update the Raspberry Pi's firmware. This step is important; enter the following in a terminal:
+```  
      sudo rpi-update
-
+```
+  3. It's time to reboot the Pi.
+```
      sudo reboot
 ```
-
-  2. Verify that you have these prerequisites installed before compiling. Copy and paste all of the text below into a terminal:
+  4. Verify that you have these prerequisites installed before compiling. Copy and paste all of the text below into a terminal:
 ```
      sudo apt-get update && sudo apt-get install git libasound2-dev libudev-dev \
                  libibus-1.0-dev libevdev-dev libdbus-1-dev xinput
 ```
-  3. Another reboot is required.
+  5. Another reboot is required.
 ```
      sudo reboot
 ```
-  4. Change to the directory you wish to compile in such as `/usr/src`.
+  6. Change to the directory you wish to compile in such as `/usr/src`.
 ```
      cd /usr/src
 ```
-  5. Clone the Q3lite repository to your local drive with git.
+  7. Clone the Q3lite repository to your local drive with git.
 ```
      sudo git clone https://github.com/cdev-tux/q3lite.git
 ```
-  6. You'll now have a subdirectory `/usr/src/q3lite`, change directory to that.
+  8. You'll now have a subdirectory `/usr/src/q3lite`, change directory to that.
 ```
      cd /usr/src/q3lite
 ```
-  7. The default code branch is the latest code branch `dev`. If you wish to compile that branch then proceed to the  next step. If you want to compile the stable code branch `master`, then you'll need to change to that branch:
+  9. The default code branch is the latest code branch `dev`. If you wish to compile that branch then proceed to the  next step. If you want to compile the stable code branch `master`, then you'll need to change to that branch:
 ```
      sudo git checkout master
 ```
-  8. Run the make-raspberrypi.sh script as root.
+  10. Run the make-raspberrypi.sh script as root.
 ```
      sudo ./make-raspberrypi.sh
 ```
-  9. Once the compile process is complete you can proceed to the **Installation** section below to finish the install.  
+  11. Once the compile process is complete you can proceed to the **Installation** section below to finish the install.  
 
 &nbsp;
 
@@ -134,10 +137,12 @@
   7. You can launch Q3lite from the applications menu located in the Games section or by right-clicking on the  applications menu icon for Q3lite and choosing "Add to desktop" to create a desktop launch icon.  
 If using Raspbian Lite you can enter at the command prompt: `sudo q3lite`. To run a timedemo, enter at the command prompt: `sudo q3lite timedemo`. To run a dedicated server, you can enter: `sudo q3lite-ded`.
 
-  8. Don't forget to copy the pak0.pk3 file from your **full** version of Quake3 (or Steam/GOG version) to:
- `/usr/local/games/quake3/baseq3`.  
-The pak0.pk3 file from the demo version of Quake3 may or may not work with ioquake3.  The ioquake3 wiki has information on the modifications necessary to get it to work: 
-http://wiki.ioquake3.org/Players_Guide#Using_Demo_Data_Files  
+  8. Don't forget to copy the pak0.pk3 file from your **full version** of Quake3 (or Steam/GOG version) to:
+ `/usr/local/games/quake3/baseq3`.    
+The pak0.pk3 file from the **demo version** of Quake3 may or may not work with ioquake3.  The ioquake3 forums have information on the modifications necessary to get it to work: 
+https://discourse.ioquake.org/t/what-does-pak0-contain/1097/5  
+The demo version of Quake3 can be downloaded from ModDB:  
+http://www.moddb.com/games/quake-iii-arena/downloads/quake-3-demo  
 I haven't tried this so I don't know if it works.
 
   9. If you chose not to download and install the updated pak files during installation, then you'll need to download them and install manually. The pak files can be downloaded from http://ioquake3.org/extras/patch-data/. Place the downloaded files in:  
@@ -149,8 +154,9 @@ I haven't tried this so I don't know if it works.
 
 &nbsp; &nbsp; If you experience trouble during the compiling or installation steps that you can't work around, try testing on a different SD card with a fresh Raspbian image. It's possible that other installed packages, drivers or settings are interfering with the compiling/installation. These steps have been tested many times without issues on fresh Raspbian Desktop/Lite installs on Jessie and Stretch. If deviations to the above steps are made then it's likely that issues will arise.  
 &nbsp; &nbsp; If Q3lite doesn't start up when launched, check `~/.q3a/baseq3/crashlog.txt` for error messages. A common cause of Q3lite not starting is that the pak0.pk3 file from the original full version of Quake III Arena is missing or corrupt. You can also launch Q3lite from a terminal with `sudo q3lite` to see additional error messages after the game runs. If you get to a black screen during the game or after it closes, you can return to the desktop by pressing `Ctrl+Alt+F1` then `Ctrl+Alt+F7`. If running Raspbian Lite you can press `Ctrl+Alt+F2` then `Ctrl+Alt+F1` to get back to tty1. If your keyboard and mouse don't function, simply unplug them for a few seconds and plug them back in. You can then close any error windows on the desktop if it's running. If you have any other issues always check the `~/.q3a/baseq3/crashlog.txt` for error messages.  
+&nbsp; &nbsp; If you get the error message `WARNING: could not set the given mode (-2)` then you probably need to update the Pi's firmware (step 2 in the **Compiling Q3lite** section above). Thanks to Raspberry Pi forum user [jpwhit](https://www.raspberrypi.org/forums/viewtopic.php?f=78&t=198680&sid=ae67a8f0b5eacad5218fcf3bca079b71&start=50#p1298160) for reporting this solution.  
 &nbsp; &nbsp; There are known incompatibilities with PulseAudio, so if you're having sound crackling or distortion issues try removing the PulseAudio package with `sudo apt-get remove pulseaudio`.  For additional sound fixes and issues see section 2.7 of the [[Q3lite FAQ|Q3lite-FAQ]].  
-&nbsp; &nbsp; If you're still having issues you may want to try the latest development version of Q3lite by compiling the "dev" branch.  You can check your current Q3lite version number by pulling down the in-game console and verifying the version number in the lower right corner. You can also verify the latest Git commit number by changing to the Q3lite source code directory and entering in a terminal: `git log`. Also see the [[Q3lite FAQ|Q3lite-FAQ]] to find tips on solving common issues.  
+&nbsp; &nbsp; If you're still having issues make sure that you're using the latest development version of Q3lite by compiling the "dev" branch (the default).  You can check your current Q3lite version number by pulling down the in-game console and verifying the version number in the lower right corner. You can also verify the latest Git commit number by changing to the Q3lite source code directory and entering in a terminal: `git log`. Also see the [[Q3lite FAQ|Q3lite-FAQ]] to find tips on solving common issues.  
 &nbsp; &nbsp; If the above steps don't solve your issue please feel free to ask for help in the Q3lite thread on the [Raspberry Pi forums](https://www.raspberrypi.org/forums/viewtopic.php?f=78&t=198680). Additionally, you can use the [Issues tracker](https://github.com/cdev-tux/q3lite/issues) to report the problem. Try to provide as much information about your installation and issue as possible, such as:  
   * Operating System, Raspbian Desktop or Raspbian Lite, and OS image release date.
   * Q3lite version or latest Git commit number (the first seven digits or so are enough to identify the Git commit).
