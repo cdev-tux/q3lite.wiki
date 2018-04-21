@@ -90,7 +90,7 @@ To launch a server on the command line enter:
 
 Note that the server will shut down automatically if you log out.  To prevent this you can run the server as a background service; see details in the next section.
 
-If you decide to run a Q3lite server on the Internet, then you should set up a suitable firewall to protect the server. Instructions for setting up a firewall are outside the scope of this wiki, so you'll need to research that. The Q3lite server.cfg file is configured by default to launch a LAN server which won't ping the master server and isn't visible on the Internet.
+If you decide to run a Q3lite server on the Internet, then you should set up a suitable firewall to protect the server. Instructions for setting up a firewall are outside the scope of this wiki, so you'll need to research that. An article entitled ["Take These Steps to Secure Your Raspberry Pi Against Attackers"](https://makezine.com/2017/09/07/secure-your-raspberry-pi-against-attackers/) has some good information to get you started, but a custom firewall is needed to properly protect a Quake 3 server running on the Internet. The Q3lite server.cfg file is configured by default to launch a LAN server which won't ping the master server and isn't visible on the Internet.
 
 ##### 1.9 - How do I launch a dedicated server in the background?  
 
