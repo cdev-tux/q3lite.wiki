@@ -14,6 +14,7 @@
     1.7 - How do I run a timedemo to benchmark the game?
     1.8 - How can I launch a dedicated server on the desktop/cmdline?
     1.9 - How do I launch a dedicated server in the background?
+    1.10 - How did you create the Q3lite Logo?
 
 
 **Section 2: Raspberry Pi Specific Questions**  
@@ -92,6 +93,7 @@ Note that the server will shut down automatically if you log out.  To prevent th
 
 If you decide to run a Q3lite server on the Internet, then you should set up a suitable firewall to protect the server. Instructions for setting up a firewall are outside the scope of this wiki, so you'll need to research that. An article entitled ["Take These Steps to Secure Your Raspberry Pi Against Attackers"](https://makezine.com/2017/09/07/secure-your-raspberry-pi-against-attackers/) has some good information to get you started, but a custom firewall is needed to properly protect a Quake 3 server running on the Internet. The Q3lite server.cfg file is configured by default to launch a LAN server which won't ping the master server and isn't visible on the Internet.
 
+
 ##### 1.9 - How do I launch a dedicated server in the background?  
 
 The systemd service file "q3lite_ded.service" is automatically installed by the Q3lite installer, but is disabled by default. You can use the "q3admin" program to |Start|Stop|Get Status|Start at Boot|Start a Logfile| for the background server. To run q3admin, enter in a terminal:
@@ -129,6 +131,12 @@ To launch a read-only logfile console for the background server, enter:
 &nbsp; &nbsp; `q3admin showlog`
 
 As mentioned above, if you decide to run a Q3lite server on the Internet, then you should set up a suitable firewall to protect the server. Instructions for setting up a firewall are outside the scope of this wiki, so you'll need to research that. The Q3lite server.cfg file is configured by default to launch a LAN server which won't ping the master server and isn't visible on the Internet.
+
+
+##### 1.10 - How did you create the Q3lite Logo?
+
+The short answer is SolidWorks™.
+
 
 &nbsp;
 
