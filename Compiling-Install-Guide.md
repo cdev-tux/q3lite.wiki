@@ -21,7 +21,7 @@
   4. Verify that you have these prerequisites installed before compiling. Copy and paste all of the text below into a terminal:
 ```
      sudo apt-get update && sudo apt-get install git libasound2-dev libudev-dev \
-                 libibus-1.0-dev libevdev-dev libdbus-1-dev libcurl4-openssl-dev xinput
+               libibus-1.0-dev libevdev-dev libdbus-1-dev libcurl4-openssl-dev xinput
 ```
   5. Another reboot is required.
 ```
