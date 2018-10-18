@@ -157,7 +157,7 @@ You should dedicate 128 MB of memory to the GPU with the line `gpu_mem=128` in t
 
 ##### 2.3 - Can I change the Q3 screen resolution from the default desktop resolution?  
 
-Yes, but it requires a manual workaround.  The Raspberry Pi video driver in the SDL2 library currently only uses the desktop resolution.  So it's necessary to use the Q3lite launch script to change the desktop resolution to the desired game resolution, launch the game, then reset the resolution upon game exit. To do this open the `/usr/local/bin/q3lite` file in your favorite text editor and uncomment the line under the section entitled "Set Q3lite video resolution mode" that sets the game resolution (remove the leading # hash mark):
+Yes, but it requires a manual workaround.  The Raspberry Pi video driver in the SDL2 library currently only uses the desktop resolution.  So it's necessary to use the Q3lite launch script to change the desktop resolution to the desired game resolution, launch the game, then reset the resolution upon game exit. To do this open the `/usr/local/bin/q3lite` file in your favorite text editor and uncomment the line under the section entitled "Set Q3lite video resolution mode" that sets the game resolution (remove the leading # hash mark). [This Link](https://github.com/cdev-tux/q3lite/blob/dev/misc/q3lite/pi/q3lite#L83) shows which line to uncomment and modify.
 
 &nbsp; &nbsp; ``#tvservice -e "DMT 85"``
 
@@ -171,7 +171,7 @@ Your monitor may show supported resolutions under CEA, DMT, or both, it just dep
 
 &nbsp; &nbsp; `tvservice -s`
 
-Uncomment the line under the section entitled "Reset desktop video resolution mode" that resets the desktop resolution (remove the leading # hash mark):
+Uncomment the line under the section entitled "Reset desktop video resolution mode" that resets the desktop resolution (remove the leading # hash mark). [This Link](https://github.com/cdev-tux/q3lite/blob/dev/misc/q3lite/pi/q3lite#L111) shows which line to uncomment and modify.
 
 &nbsp; &nbsp; ``#tvservice -e "DMT 82"``
 
