@@ -2,11 +2,11 @@
 ## <div style="text-align:center">Compiling and Installation Guide </div><BR CLEAR=”left” />
 
 
-&nbsp; &nbsp; Q3lite can install SDL2 dynamic libraries during installation, so there's no need to compile or preinstall SDL2. You can also choose to compile SDL2 yourself and tell Q3lite to use the installed libraries. See the section below entitled "Compiling SDL2 From Source Code" for details. Please keep in mind that Q3lite is currently compatible with SDL2-2.0.4 only. Newer versions of SDL2 will have subtle issues due to incompatibilities with the Q3lite OpenGL ES 1.1 renderer.  
-&nbsp; &nbsp; Although Q3lite currently supports the Broadcom video driver, you can help add support for the open source Mesa driver. Please see the [[Contributing Guide|Contributing]] for details.
+&nbsp; &nbsp; Q3lite can install SDL2 dynamic libraries during installation, so there's no need to compile or preinstall SDL2. You can also choose to compile SDL2 yourself and tell Q3lite to use the installed libraries. See the section below entitled "Compiling SDL2 From Source Code" for details. **Q3lite requires a minimum version of SDL2 2.0.9**. There's an incompatibility with Q3lite and SDL2 versions 2.0.8 and older.    
+&nbsp; &nbsp; Although Q3lite currently supports the Broadcom GLES video driver, you can help add support for the open source Mesa driver. Please see the [[Contributing Guide|Contributing]] for details.
 
 ### Compiling Q3lite  
-  1. Make sure that you have all Raspbian updates installed.  The compile or installation may fail if you don't have all of the updates. Your Pi will need to be connected to the Internet to install these. Enter the following in a terminal:
+  1. Please make sure that you have all Raspbian updates installed.  The compile or installation will fail if you don't have all of the updates. Your Pi will need to be connected to the Internet to install these. Enter the following in a terminal:
 ```
      sudo apt-get update && sudo apt-get upgrade && sudo apt-get dist-upgrade
 ```
@@ -21,7 +21,8 @@
   4. Verify that you have these prerequisites installed before compiling. Copy and paste all of the text below into a terminal:
 ```
      sudo apt-get update && sudo apt-get install git libasound2-dev libudev-dev \
-            libibus-1.0-dev libevdev-dev libdbus-1-dev libcurl4-openssl-dev xinput
+            libibus-1.0-dev libevdev-dev libdbus-1-dev libcurl4-openssl-dev \
+            fcitx-libs-dev libsamplerate0-dev xinput
 ```
   5. Another reboot is required.
 ```
@@ -35,7 +36,7 @@
 ```
      sudo git clone https://github.com/cdev-tux/q3lite.git
 ```
-  8. You'll now have a subdirectory `/usr/src/q3lite`, change directory to that.
+  8. You'll now have a subdirectory `/usr/src/q3lite`, change to that directory.
 ```
      cd /usr/src/q3lite
 ```
@@ -73,12 +74,8 @@
     MISSIONPACK          - rename 'missionpack'
     MISSIONPACK_CFLAGS   - custom CFLAGS for missionpack (default
                             '-DMISSIONPACK')
-    USE_OPENAL           - use OpenAL where available
-    USE_OPENAL_DLOPEN    - link with OpenAL at runtime
     USE_CURL             - use libcurl for http/ftp download support
     USE_CURL_DLOPEN      - link with libcurl at runtime
-    USE_CODEC_VORBIS     - enable Ogg Vorbis support
-    USE_CODEC_OPUS       - enable Ogg Opus support
     USE_MUMBLE           - enable Mumble support
     USE_VOIP             - enable built-in VoIP support
     USE_INTERNAL_LIBS    - build internal libraries instead of dynamically
@@ -134,16 +131,15 @@
 ```
 <img src="https://raw.githubusercontent.com/cdev-tux/q3lite/master/misc/q3lite/img/app_menu.jpg" width="345" align="right" style="margin-left:15px;margin-top:40px" alt="App Menu">
 
-  7. You can launch Q3lite from the applications menu located in the Games section or by right-clicking on the  applications menu icon for Q3lite and choosing "Add to desktop" to create a desktop launch icon.  
-If using Raspbian Lite you can enter at the command prompt: `sudo q3lite`. To run a timedemo, enter at the command prompt: `sudo q3lite timedemo`. To run a dedicated server, you can enter: `sudo q3lite-ded`.
-
-  8. Don't forget to copy the pak0.pk3 file from your **full version** of Quake3 (or Steam/GOG version) to:
+  7. Don't forget to copy the pak0.pk3 file from your **full version** of Quake3 (or Steam/GOG version) to:
  `/usr/local/games/quake3/baseq3`.    
 The pak0.pk3 file from the **demo version** of Quake3 may or may not work with ioquake3.  The ioquake3 forums have information on the modifications necessary to get it to work: 
 https://discourse.ioquake.org/t/what-does-pak0-contain/1097/5  
 The demo version of Quake3 can be downloaded from ModDB:  
 http://www.moddb.com/games/quake-iii-arena/downloads/quake-3-demo  
-I haven't tried this so I don't know if it works.
+I haven't tried this so I don't know if it works.  
+
+  8. You can launch Q3lite from the applications menu located in the Games section or by right-clicking on the  applications menu icon for Q3lite and choosing "Add to desktop" to create a desktop launch icon. If using Raspbian Lite you can enter at the command prompt: `sudo q3lite`. To run a timedemo, enter at the command prompt: `sudo q3lite timedemo`. To run a dedicated server, you can enter: `sudo q3lite-ded`.  
 
   9. If you chose not to download and install the updated pak files during installation, then you'll need to download them and install manually. The pak files can be downloaded from http://ioquake3.org/extras/patch-data/. Place the downloaded files in:  
  `/usr/local/games/quake3/baseq3`.
@@ -184,7 +180,7 @@ I haven't tried this so I don't know if it works.
   sudo mv /usr/local/lib/q3lite /usr/local/lib/q3lite_bak
 ```
 
-  If you rename or delete the `/usr/local/lib/q3lite` directory and you haven't compiled SDL2 yet then Q3lite won't run, so be aware of that.  Q3lite can reinstall the SDL2 dynamic libraries at any time by running the make-raspberrypi.sh script with the install argument.  Change directory to the Q3lite source code directory, which from the previous example is:
+  If you rename or delete the `/usr/local/lib/q3lite` directory and you haven't compiled SDL2 yet then Q3lite won't run, so be aware of that.  Q3lite can reinstall the SDL2 dynamic libraries at any time by running the make-raspberrypi.sh script with the install argument.  Change to the Q3lite source code directory, which from the previous example is:
 
 ```
   cd /usr/src/q3lite
@@ -202,13 +198,14 @@ I haven't tried this so I don't know if it works.
 
      sudo apt-get autoremove -y
 ```
-  2. Install SDL2 build dependencies if you haven't already.  Note that these are the same prerequisites as Q3lite requires with the addition of the "debhelper" package at the end of the list. Copy and paste all of the text below into a terminal:
+  2. Install SDL2 build dependencies.  Note that these are the same prerequisites as Q3lite, so if you've already installed them then you can skip this step. Copy and paste all of the text below into a terminal:
 
 ```
      sudo apt-get update && sudo apt-get install git libasound2-dev libudev-dev \
-                 libibus-1.0-dev libevdev-dev libdbus-1-dev xinput
+            libibus-1.0-dev libevdev-dev libdbus-1-dev libcurl4-openssl-dev \
+            fcitx-libs-dev libsamplerate0-dev xinput
 ```
-  3. Q3lite **requires SDL2 2.0.4** compiled with the configure options shown below. **At this time there's an incompatibility issue with Q3lite and SDL2 version 2.0.5 and newer.** You can experiment with other versions of SDL2, however with some versions such as 2.0.5 you won't be able to type text into the Quake3 player console after a single player skirmish, so exercise caution. Some of the compatibility issues are very subtle, so for the time being we'll use 2.0.4 until a solution is found.
+  3. **Q3lite requires a minimum version of SDL2 2.0.9** compiled with the configure options shown below. Note that there's an incompatibility with Q3lite and SDL2 versions 2.0.8 and older.  
 
   4. Change to the directory you wish to compile in such as `/usr/src`.
 
@@ -216,36 +213,43 @@ I haven't tried this so I don't know if it works.
      cd /usr/src
 ```
 
-  5. Download the [SDL2 2.0.4 source code](https://www.libsdl.org/release/SDL2-2.0.4.tar.gz) and save the file to `/usr/src`. Uncompress the SDL2-2.0.4.tar.gz archive so that you have a subdirectory such as `/usr/src/SDL2-2.0.4`.
+  5. Download the [SDL2 2.0.9 source code](https://www.libsdl.org/release/SDL2-2.0.9.tar.gz) and save the file to `/usr/src`. Uncompress the SDL2-2.0.9.tar.gz archive so that you have a subdirectory such as `/usr/src/SDL2-2.0.9`.
 ```
-     sudo tar -xvf SDL2-2.0.4.tar.gz
+     sudo tar -xvf SDL2-2.0.9.tar.gz
 ```
 
       Change the ownership/group of SDL2 source files to root:root.
 
 ```
-     sudo chown -R root:root SDL2-2.0.4
+     sudo chown -R root:root SDL2-2.0.9
 ```
 
       Change to that subdirectory.
 
 ```
-     cd /usr/src/SDL2-2.0.4
+     cd /usr/src/SDL2-2.0.9
 ```
 
-  6. Enter the configure options in a terminal to create settings for the compile. The configure options below pertain to SDL2-2.0.4 only, newer versions of SDL2 may require different options to compile correctly. Copy and paste all of the text below into a terminal, then press Enter:
+  6. Enter the configure options in a terminal to create settings for the compile. The configure options below pertain to SDL2-2.0.9 only, newer versions of SDL2 may require different options to compile correctly. Copy and paste all of the text below into a terminal, then press Enter:
 
 ```
-     ./configure --host=arm-raspberry-linux-gnueabihf \
-                 --enable-alsa \
-                 --disable-alsa-shared \
-                 --disable-pulseaudio \
-                 --disable-esd \
-                 --disable-video-mir \
-                 --disable-video-wayland \
-                 --disable-video-x11 \
-                 --disable-video-vivante \
-                 --disable-video-opengl
+     sudo ./configure --host=arm-raspberry-linux-gnueabihf \
+                      --enable-alsa \
+                      --disable-alsa-shared \
+                      --disable-pulseaudio \
+                      --disable-esd \
+                      --disable-dummyaudio \
+                      --disable-diskaudio \
+                      --disable-oss \
+                      --disable-video-kmsdrm \
+                      --enable-video-rpi \
+                      --disable-video-x11 \
+                      --disable-video-dummy \
+                      --disable-video-mir \
+                      --disable-video-wayland \
+                      --disable-video-vivante \
+                      --disable-video-vulkan \
+                      --disable-video-opengl
 ```
 
   7. Compile SDL2 using all four processor cores.  Omit the -j4 flag if using a
@@ -261,7 +265,7 @@ I haven't tried this so I don't know if it works.
 ```
      sdl2-config --version
 ```
-  10. You're ready to test your newly compiled version of SDL2. When your done testing you can rename the `/usr/local/lib/q3lite_bak` directory to it's original name so that Q3lite uses the compatible SDL2-2.0.4 libraries again.
+  10. You're ready to test your newly compiled version of SDL2. When your done testing you can rename the `/usr/local/lib/q3lite_bak` directory to it's original name so that Q3lite uses the compatible SDL2-2.0.9 libraries again.
 ```
      sudo mv /usr/local/lib/q3lite_bak /usr/local/lib/q3lite
 ```
