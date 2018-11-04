@@ -139,7 +139,8 @@ The demo version of Quake3 can be downloaded from ModDB:
 http://www.moddb.com/games/quake-iii-arena/downloads/quake-3-demo  
 I haven't tried this so I don't know if it works.  
 
-  8. You can launch Q3lite from the applications menu located in the Games section or by right-clicking on the  applications menu icon for Q3lite and choosing "Add to desktop" to create a desktop launch icon. If using Raspbian Lite you can enter at the command prompt: `sudo q3lite`. To run a timedemo, enter at the command prompt: `sudo q3lite timedemo`. To run a dedicated server, you can enter: `sudo q3lite-ded`.  
+  8. You can launch Q3lite from the applications menu located in the Games section or by right-clicking on the  applications menu icon for Q3lite and choosing "Add to desktop" to create a desktop launch icon.  
+If using Raspbian Lite you can enter at the command prompt: `sudo q3lite`. To run a timedemo, enter at the command prompt: `sudo q3lite timedemo`. To run a dedicated server, you can enter: `sudo q3lite-ded`.  
 
   9. If you chose not to download and install the updated pak files during installation, then you'll need to download them and install manually. The pak files can be downloaded from http://ioquake3.org/extras/patch-data/. Place the downloaded files in:  
  `/usr/local/games/quake3/baseq3`.
