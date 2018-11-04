@@ -204,7 +204,7 @@ If using Raspbian Lite you can enter at the command prompt: `sudo q3lite`. To ru
 ```
      sudo apt-get update && sudo apt-get install git libasound2-dev libudev-dev \
             libibus-1.0-dev libevdev-dev libdbus-1-dev libcurl4-openssl-dev \
-            fcitx-libs-dev libsamplerate0-dev xinput
+            fcitx-libs-dev libgbm-dev libsamplerate0-dev xinput
 ```
   3. **Q3lite requires a minimum version of SDL2 2.0.9** compiled with the configure options shown below. Note that there's an incompatibility with Q3lite and SDL2 versions 2.0.8 and older.  
 
