@@ -22,7 +22,7 @@
 ```
      sudo apt-get update && sudo apt-get install git libasound2-dev libudev-dev \
             libibus-1.0-dev libevdev-dev libdbus-1-dev libcurl4-openssl-dev \
-            fcitx-libs-dev libsamplerate0-dev xinput
+            fcitx-libs-dev libgbm-dev libsamplerate0-dev xinput
 ```
   5. Another reboot is required.
 ```
