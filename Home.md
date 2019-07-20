@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/cdev-tux/q3lite/master/misc/q3lite/img/spacer.gif" width="1" height="204"><img src="https://raw.githubusercontent.com/cdev-tux/q3lite/master/misc/q3lite/img/q3lite_logo.gif" height="204" alt="Q3lite Logo"><img src="https://raw.githubusercontent.com/cdev-tux/q3lite/master/misc/q3lite/img/spacer.gif" width="1" height="204"><img src="https://raw.githubusercontent.com/cdev-tux/q3lite/master/misc/q3lite/img/q3lite-screenshot.jpg" height="204" alt="Q3lite Screenshot">
+<img height=auto width=29% src="https://raw.githubusercontent.com/cdev-tux/q3lite/master/misc/q3lite/img/q3lite_logo.gif" alt="Q3lite Logo"><img height=auto width=69% src="https://raw.githubusercontent.com/cdev-tux/q3lite/master/misc/q3lite/img/q3lite-screenshot.jpg" alt="Q3lite Screenshot">
 ## <div style="text-align:center">Q3lite Documentation Wiki </div><br clear="left" />
 
 ### What is Q3lite?
