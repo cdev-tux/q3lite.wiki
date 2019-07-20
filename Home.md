@@ -60,5 +60,7 @@
   * [FPS Tweak Commands](https://web.archive.org/web/20150428120157/http://planetquake3.net/tweak/fps_commands.html)
   * [Why Your Framerate Affects Jumping](https://web.archive.org/web/20090205103607/http://ucguides.savagehelp.com:80/Quake3/FAQFPSJumps.html)
   * [Bunnyhopping from the Programmer's Perspective](https://flafla2.github.io/2015/02/14/bunnyhop.html)
+  * [Strafing Theory](http://www.funender.com/quake/articles/strafing_theory.html)
+  * [Implementing Strafe Jumping](https://gamedev.stackexchange.com/questions/45639/implementing-strafe-jumping)
   * [In-depth ioquake3 programming](http://openarena.ws/board/index.php?topic=4763.0)
 
