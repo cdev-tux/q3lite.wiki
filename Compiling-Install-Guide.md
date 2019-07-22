@@ -2,7 +2,7 @@
 ## <div style="text-align:center">Compiling and Installation Guide </div><BR CLEAR=”left” />
 
 **Raspberry Pi 4B Update:**  
-&nbsp; &nbsp; Q3lite currently runs on the Raspberry Pi’s legacy Broadcom video driver only.  You’ll have to set the Pi to boot using the legacy driver or the game won’t run.  Although the code to support the Raspberry Pi 4B has been written, I don’t currently have a 4B to test the code before release, as they are currently sold out.  Once I have one for testing, I’ll update the source code to support the Raspberry Pi 4B.
+&nbsp; &nbsp; Q3lite currently runs on the Raspberry Pi’s legacy Broadcom video driver only.  The Pi 4B doesn't support the Broadcom video driver (or the SDL2 RPI driver), so the code will have to be modified to support the Raspberry Pi 4B.  This will take some time to implement, so your patience and understanding are appreciated.
 
 &nbsp; &nbsp; Q3lite can install SDL2 dynamic libraries during installation, so there's no need to compile or preinstall SDL2. You can also choose to compile SDL2 yourself and tell Q3lite to use the installed libraries. See the section below entitled "Compiling SDL2 From Source Code" for details. **Q3lite requires a minimum version of SDL2 2.0.9**. There's an incompatibility with Q3lite and SDL2 versions 2.0.8 and older.    
 &nbsp; &nbsp; Although Q3lite currently supports the Broadcom GLES video driver, you can help add support for the open source Mesa driver. Please see the [[Contributing Guide|Contributing]] for details.  
