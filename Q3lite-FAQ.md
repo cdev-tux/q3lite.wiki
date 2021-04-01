@@ -28,6 +28,7 @@
     2.7 - How can I fix distorted sound output from the 3.5mm audio jack?  
     2.8 - Can I swap an SD card w/Q3lite from a Pi 1 to a Pi 3 or vice versa?  
     2.9 - How can I improve game performance?
+    2.10 - Why can't I see through portals or see reflections in mirrors?
 
 
 ---
@@ -256,3 +257,10 @@ When Q3lite runs it will automatically determine which architecture it's running
   * Lower your game resolution and video settings. 720P resolution seems to be the point where you begin to get diminishing returns on a Pi 3. Below that resolution, the game appears to begin being CPU bound. This will vary with different architectures and system settings.
   * Consider adding an I2S interface sound board. The Pimoroni pHAT DAC offers better sound than on-board, and was good for a ~2.5 fps increase during testing.  This isn't an endorsement, just what was observed during use on my system. Other similar boards may offer an increase or decrease in performance. I tested a $5 generic USB sound board and lost 5-7 fps, so I wouldn't recommend those. Test sound boards at your own expense and risk, I don't guarantee any results.
   * Compiler settings. Although a lot of testing went into the default compiler settings for each architecture, there may be additional settings that will improve performance. Feel free to test different things and let me know if you find improvements.
+
+##### 2.10 - Why can't I see through portals or see reflections in mirrors?
+Set r_fastsky to zero to see through portals and to see reflections in mirrors. This slows down the frame rate quite a bit, so that’s why it’s turned off by default. You can bind a key to toggle the setting on and off. This can be set in autoexec.cfg or in the console:
+
+r_fastsky "0"
+
+https://github.com/cdev-tux/q3lite/blob/dev/misc/q3lite/autoexec.cfg#L547-L548
